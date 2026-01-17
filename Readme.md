@@ -358,3 +358,7 @@ This backend application successfully implements a secure and scalable Studentâ€
 It follows industry best practices such as JWT-based authentication, modular MVC architecture, and strict role-based authorization.
 
 The system is ready for frontend integration, deployment, and further enhancements.
+
+---
+#### Created by 
+ ***SAFWAN AHMAD***
